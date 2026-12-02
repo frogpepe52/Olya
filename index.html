@@ -6,10 +6,13 @@
 <title>Оле</title>
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
-  html { height: 100%; }
+  html {
+    height: 100%;
+    background: radial-gradient(circle at 20% 10%, #3a1445, #12041e 70%);
+    background-color: #12041e;
+  }
   body {
     font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-    background: radial-gradient(circle at 20% 10%, #3a1445, #12041e 70%);
     color: #ffe9f2;
     overflow-x: hidden;
     overflow-y: auto;
@@ -54,28 +57,28 @@
     <h1>Настоящая концовка</h1>
     <div class="letter">
       <p>Я не знаю, как объяснить это словами, поэтому сделал сайт.</p>
-      <p>Ты — лучшее, что случилось со мной. Не «одна из», не «самое яркое». Просто лучшее. Я просыпаюсь и первая мысль — о тебе. Засыпаю — и тоже о тебе. Между этими двумя мыслями помещается весь мой день, и в каждой мелочи есть ты: в песне, которую ты прислала, в том, как ты смеёшься, в тарелке, которую ты пододвинула ко мне ближе, чем к себе.</p>
-      <p>Я люблю тебя не «несмотря на» и не «за». Я люблю тебя просто так — как любят утро, снег за окном, когда никуда не надо, и человека, рядом с которым всегда хорошо.</p>
-      <p>Если бы мне дали выбрать кого угодно, в любом мире — я бы всё равно выбрал тебя. Вечность — это долго, но с тобой мне её не хватило бы.</p>
+      <p>Ты лучшее, что случилось со мной. Не «одна из», не «самое яркое». Просто лучшее. Я просыпаюсь и первая мысль о тебе. Засыпаю и тоже о тебе. Между этими двумя мыслями помещается весь мой день, и в каждой мелочи есть ты: в песне, которую ты прислала, в том, как ты смеёшься, да на самом деле во всем.</p>
+      <p>Я люблю тебя не "несмотря на что-то" и не "за что-то". Я люблю тебя просто так — как любят утро, снег за окном, когда никуда не надо, и человека, рядом с которым всегда хорошо.</p>
+      <p>Если бы мне дали выбрать кого угодно, в любом мире, в любых параллельных вселеных я бы всё равно выбрал тебя. Вечность это долго, но с тобой мне её не хватило бы.</p>
       <p>Я очень очень сильно люблю тебя, милая❤❤❤</p>
     </div>
-    <div class="sign">— от того, кто любит тебя сильнее, чем умеет это сказать</div>
-    <div class="kbd">ЛЮБЛЮ ТЕБЯ</div>
+    <div class="sign">от того, кто любит тебя сильнее, чем умеет это сказать</div>
+    <div class="kbd">ЛЮБЛЮ ТЕБЯ, СОЛНЫШКО</div>
   </main>
 
 <script>
-  // Падающие сердечки: 18 штук, у каждого свой размер, скорость и задержка
+  // Падающие сердечки: 40 штук, у каждого свой размер, цвет, скорость и задержка
   const wrap = document.getElementById('hearts');
-  const colors = ['#ff5c8a', '#ff8fa3', '#ffd1dc', '#ff7c6b', '#ffffff'];
-  for (let i = 0; i < 18; i++) {
+  const colors = ['#ff5c8a', '#ff8fa3', '#ffd1dc', '#ff7c6b', '#ffffff', '#ffb3c8', '#ffe3ea'];
+  for (let i = 0; i < 40; i++) {
     const el = document.createElement('span');
     el.className = 'heart';
-    el.textContent = '❤';
+    el.textContent = Math.random() < 0.5 ? '❤' : '♥';
     el.style.left = Math.random() * 100 + 'vw';
-    el.style.fontSize = (0.9 + Math.random() * 2.2) + 'rem';
+    el.style.fontSize = (0.8 + Math.random() * 2.4) + 'rem';
     el.style.color = colors[Math.floor(Math.random() * colors.length)];
-    el.style.animationDuration = (6 + Math.random() * 9) + 's';
-    el.style.animationDelay = (Math.random() * 9) + 's';
+    el.style.animationDuration = (5 + Math.random() * 12) + 's';
+    el.style.animationDelay = (Math.random() * 12) + 's';
     wrap.appendChild(el);
   }
 </script>
