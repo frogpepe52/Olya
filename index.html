@@ -62,24 +62,23 @@
       <p>Ты — лучшее, что случилось со мной. Не «одна из», не «самое яркое». Просто лучшее. Я просыпаюсь и первая мысль — о тебе. Засыпаю — и тоже о тебе. Между этими двумя мыслями помещается весь мой день, и в каждой мелочи есть ты: в песне, которую ты прислала, в том, как ты смеёшься, в тарелке, которую ты пододвинула ко мне ближе, чем к себе.</p>
       <p>Я люблю тебя не «несмотря на» и не «за». Я люблю тебя просто так — как любят утро, снег за окном, когда никуда не надо, и человека, рядом с которым всегда хорошо.</p>
       <p>Если бы мне дали выбрать кого угодно, в любом мире — я бы всё равно выбрал тебя. Вечность — это долго, но с тобой мне её не хватило бы.</p>
-      <p>Я очень очень сильно люблю тебя, милая❤❤❤</p>
+      <p>Я очень очень сильно люблю тебя, милая❤</p>
     </div>
     <div class="sign">— от того, кто любит тебя сильнее, чем умеет это сказать</div>
     <div class="kbd">ЛЮБЛЮ ТЕБЯ</div>
   </main>
 
 <script>
-  // Падающие сердечки: 150 штук, у каждого свой размер, цвет, скорость и задержка
+  // Падающие сердечки: 150 одинаковых ❤, у каждого свой размер, оттенок, скорость и задержка
   const wrap = document.getElementById('hearts');
-  const colors = ['#ff5c8a', '#ff8fa3', '#ffd1dc', '#ff7c6b', '#ffffff', '#ffb3c8', '#ffe3ea', '#ff9db8'];
-  const symbols = ['❤', '♥', '💗', '💖'];
+  const colors = ['#ff3c6b', '#ff5c8a', '#ff7fb2', '#ff9d5c', '#ff8fa3'];
   const count = 150;
   for (let i = 0; i < count; i++) {
     const el = document.createElement('span');
     el.className = 'heart';
-    el.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+    el.textContent = '❤';
     el.style.left = Math.random() * 100 + 'vw';
-    el.style.fontSize = (0.7 + Math.random() * 2.6) + 'rem';
+    el.style.fontSize = (0.7 + Math.random() * 2.2) + 'rem';
     el.style.color = colors[Math.floor(Math.random() * colors.length)];
     el.style.animationDuration = (4 + Math.random() * 14) + 's';
     el.style.animationDelay = (Math.random() * 16) + 's';
